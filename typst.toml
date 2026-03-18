@@ -1,0 +1,9 @@
+[package]
+name = "mit-6.1200j"
+version = "0.1.0"
+entrypoint = "main.typ"
+compiler = "0.14.2"
+
+[dependencies]
+noteworthy = "0.3.0"
+cetz = "0.4.2"
