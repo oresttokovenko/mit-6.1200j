@@ -7,7 +7,10 @@
 
 // Override environments with bar style (colored left-border)
 #import "@preview/theoretic:0.3.0" as theoretic
-#import theoretic.presets.bar: definition, note, theorem, example, remark, lemma, corollary, proposition, axiom, proof, exercise
+#import theoretic.presets.bar: (
+  axiom, corollary, definition, example, exercise, lemma, note, proof,
+  proposition, remark, theorem,
+)
 
 // Callout box for key formulas
 #let formula(title: none, body) = block(

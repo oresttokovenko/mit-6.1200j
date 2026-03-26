@@ -32,4 +32,19 @@
 
 #pagebreak()
 
+= Problem Sets
+
+#include "problem-sets/pset-01.typ"
+#include "problem-sets/pset-02.typ"
+#include "problem-sets/pset-03.typ"
+#include "problem-sets/pset-04.typ"
+#include "problem-sets/pset-05.typ"
+#include "problem-sets/pset-06.typ"
+#include "problem-sets/pset-07.typ"
+#include "problem-sets/pset-08.typ"
+#include "problem-sets/pset-09.typ"
+#include "problem-sets/pset-10.typ"
+
+#pagebreak()
+
 #include "final-exam/final-exam-review.typ"
