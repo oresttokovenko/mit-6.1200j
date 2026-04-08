@@ -12,6 +12,9 @@
   proposition, remark, theorem,
 )
 
+// Fake small caps for fonts that lack OpenType smcp support
+#let sc(body) = text(size: 0.7em, body)
+
 // Callout box for key formulas
 #let formula(title: none, body) = block(
   width: 100%,
